@@ -1,10 +1,10 @@
 {
-    "version": "6.9",
+    "version": "7.0",
     "description": "Alt-Tab replacement with search, live previews and app cloud",
     "homepage": "https://www.ntwind.com/software/alttabter.html",
     "license": "Proprietary",
-    "url": "https://www.ntwind.com/download/AltTabTer_6.9-setup.exe",
-    "hash": "c58955b534940faa4544e7b62ec6ccdfe53ac18f04f909de1b078a1d383a9d60",
+    "url": "https://www.ntwind.com/download/AltTabTer_7.0-setup.exe",
+    "hash": "5254093c259bc095bdc202c888107c187d75e425a56242e74922e3250670fbaa",
     "depends": "main/7zip",
     "installer": {
         "script": [
